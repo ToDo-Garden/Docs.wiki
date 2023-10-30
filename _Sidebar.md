@@ -18,6 +18,4 @@
 
 ### [Ground-rule](https://github.com/ToDo-Garden/Docs/wiki/Ground%E2%80%90rule#-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%A3%B0)
 
-- [PR 컨벤션](https://github.com/ToDo-Garden/Docs/wiki/%08PR-%EC%BB%A8%EB%B2%A4%EC%85%98)
-
 - [커밋 컨벤션](https://github.com/ToDo-Garden/Docs/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
