@@ -12,6 +12,9 @@
 
 <details> 
   <summary>회고록</summary>
+
+  - [1주차 회고](https://www.figma.com/file/T7xxzoncD26mocspMGHZJp/%ED%88%AC%EB%91%90%EA%B0%80%EB%93%A0-1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0?type=whiteboard&node-id=0%3A1&t=H2JtoN5aSyV07B5A-1)
+
 </details>
 
 ---
