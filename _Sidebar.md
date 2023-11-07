@@ -4,6 +4,10 @@
 ### 미팅
 <details> 
   <summary>데일리 스크럼</summary>
+
+- 1주차  
+   - [231107 화요일](https://www.notion.so/03045707106a4840a4471ec830d19bc3?pvs=4)
+
 </details>
 
 <details> 
