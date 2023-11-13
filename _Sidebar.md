@@ -9,6 +9,8 @@
    - [231107 화요일](https://www.notion.so/03045707106a4840a4471ec830d19bc3?pvs=4)
    - [231108 수요일](https://www.notion.so/59159cc2a4b642b9906b2d7aecb10827?pvs=4)
    - [231110 금요일](https://www.notion.so/7ffa3f6600354e53916abdb6bba51197?pvs=4)
+- 2주차
+   - [231113 월요일](https://www.notion.so/e11acc17c25c4ce7b1412cba78efd16a?pvs=4)
 
 </details>
 
